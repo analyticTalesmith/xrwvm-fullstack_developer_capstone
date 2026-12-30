@@ -1,0 +1,98 @@
+<html>
+<head>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
+</head>
+<div>
+  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
+    <div class="container-fluid">
+      <h2 style="padding-right: 5%;">Dealerships</h2>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" aria-current="page" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" style="font-size: larger;" href="/contact">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="card" style="width: 80%; margin: auto; margin-top: 5%; padding-bottom: 2%;">
+    <div class="banner" name="contact-header" style="padding: 2%;">
+      <h1>Contact Us</h1>
+      <p>Have questions about our totally real inventory of 100% genuine automobiles? Reach out to Best Cars Dealership anytime!</p>
+    </div>
+
+    <div style="display: flex; flex-direction: row; flex-wrap: wrap; justify-content: space-around; margin: auto; width: 95%;">
+      
+      <!-- Left Column: Dealership Contact Info Card -->
+      <div class="card" style="width: 45%; min-width: 280px; margin-bottom: 2%;">
+        <div style="background-color: darkturquoise; color: black; padding: 15px; text-align: center; font-weight: bold; font-size: 1.2rem;">
+          Headquarters &amp; Showroom
+        </div>
+        <div class="card-body">
+          <p class="title"><strong>Customer Service</strong></p>
+          <p class="card-text">support@bestcarsexample.com</p>
+          <hr>
+          <p class="title"><strong>National Sales Team</strong></p>
+          <p class="card-text">sales@bestcarsexample.com<br>1-800-555-CARS (1-800-555-2277)</p>
+          <hr>
+          <p class="title"><strong>Public Relations &amp; Media</strong></p>
+          <p class="card-text">pr@bestcarsexample.com</p>
+          <hr>
+          <p class="title"><strong>Main Lot Location</strong></p>
+          <p class="card-text">1234 Automobile Blvd, Suite 404<br>Carville, USA 00000</p>
+          <hr>
+          <p class="title"><strong>Become a Best Cars Dealer</strong></p>
+          <p class="card-text">Visit <a href="#">joinbestcarsexample.com</a> to apply.</p>
+        </div>
+      </div>
+
+      <!-- Right Column: Dummy Contact Form Card -->
+      <div class="card" style="width: 45%; min-width: 280px; margin-bottom: 2%;">
+        <div style="background-color: darkturquoise; color: black; padding: 15px; text-align: center; font-weight: bold; font-size: 1.2rem;">
+          Send Us a Message
+        </div>
+        <div class="card-body">
+          <form onsubmit="event.preventDefault(); alert('Thanks! Your fake message has been sent to our imaginary sales team.');">
+            <div class="mb-3">
+              <label for="contactName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="contactName" placeholder="e.g., Jane Driver" required>
+            </div>
+            <div class="mb-3">
+              <label for="contactEmail" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="contactTopic" class="form-label">Department</label>
+              <select class="form-select" id="contactTopic">
+                <option selected>Vehicle Sales Inquiry</option>
+                <option>Financing &amp; Trade-Ins</option>
+                <option>Service &amp; Maintenance</option>
+                <option>General Compliments for Jack Doe</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="contactMessage" class="form-label">Message</label>
+              <textarea class="form-control" id="contactMessage" rows="3" placeholder="Tell us about the car you're looking for..." required></textarea>
+            </div>
+            <button type="submit" class="btn w-100" style="background-color: darkturquoise; font-weight: bold;">
+              Submit Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</html>
